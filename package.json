@@ -20,7 +20,7 @@
 		"@tailwindcss/typography": "^0.5.19",
 		"@tailwindcss/vite": "^4.3.0",
 		"astro": "^7.4.11",
-		"satteri": "^0.11.7",
+		"satteri": "^0.12.0",
 		"sharp": "^0.35.0",
 		"tailwindcss": "^4.3.0"
 	},
